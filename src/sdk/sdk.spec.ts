@@ -17,7 +17,7 @@ describe('Sdk.createOrder', () => {
     const protocolFeeReceiver = '0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5'
     const integratorFeeReceiver = '0x2222222222222222222222222222222222222222'
     const extensionAddress = '0xc0dfdb9e7a392c3dbbe7c6fbe8fbc1789c9fe05e'
-    const source = 'aba10994' // bare hex from API (provider track code)
+    const source = '0xaba10994' // 0x-prefixed 4-byte hex from API (provider track code)
 
     const orderInfo = {
         makerAsset,
@@ -36,7 +36,7 @@ describe('Sdk.createOrder', () => {
         whitelistDiscountPercent: 0,
         protocolFeeReceiver,
         extensionAddress,
-        source: 'abcd1234'
+        source: '0xabcd1234'
     }
 
     const feeInfoWithIntegrator: FeeInfoDTO = {
@@ -78,8 +78,8 @@ describe('Sdk.createOrder', () => {
 
         const order = await sdk.createOrder(orderInfo)
 
-        // API returns bare hex; setSource keccak-hashes non-0x values
-        expect(order.getTrackCode()).toBe('0xb5e948e6')
+        // API returns 0x-prefixed 4-byte hex; it is embedded directly without re-hashing
+        expect(order.getTrackCode()).toBe('0xaba10994')
         expect(order.build().salt).toBe(order.salt.toString())
 
         order.setSource('0xdeadbeef')
