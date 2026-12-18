@@ -86,6 +86,18 @@ describe('Sdk.createOrder', () => {
         expect(order.getTrackCode()).toBe('0xdeadbeef')
     })
 
+    it('hashes bare 8-char hex source from non-upgraded APIs', async () => {
+        mockHttpConnector.get.mockResolvedValueOnce({
+            ...feeInfoWithIntegrator,
+            source: 'aba10994'
+        })
+
+        const order = await sdk.createOrder(orderInfo)
+
+        // Non-0x values are keccak-hashed by getTrackCodeForSource
+        expect(order.getTrackCode()).toBe('0xb5e948e6')
+    })
+
     it('does not overwrite track code when salt is provided', async () => {
         mockHttpConnector.get.mockResolvedValue(feeInfoWithIntegrator)
 
