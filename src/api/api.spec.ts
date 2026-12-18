@@ -365,7 +365,7 @@ describe('Api', () => {
             integratorFeeBps: 50,
             integratorFeeReceiver: '0x3333333333333333333333333333333333333333',
             integratorFeeSharePercent: 85,
-            source: 'abcd1234'
+            source: '0xabcd1234'
         }
 
         it('should fetch fee params', async () => {
@@ -390,7 +390,7 @@ describe('Api', () => {
             )
             expect(result.integratorFeeBps).toBe(50)
             expect(result.integratorFeeSharePercent).toBe(85)
-            expect(result.source).toBe('abcd1234')
+            expect(result.source).toBe('0xabcd1234')
         })
     })
 
