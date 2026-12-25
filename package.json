@@ -59,7 +59,7 @@
   },
   "dependencies": {
     "@1inch/byte-utils": "3.0.0",
-    "ethers": "6.16.0"
+    "ethers": "6.18.0"
   },
   "devDependencies": {
     "@1inch/eslint-config": "5.0.0",
@@ -71,7 +71,7 @@
     "@types/node": "^22.17.0",
     "@typescript-eslint/eslint-plugin": "~8.20.0",
     "@typescript-eslint/parser": "~8.20.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "eslint": "^9.32.0",
     "eslint-config-prettier": "~10.1.8",
     "eslint-config-standard": "^17.1.0",
@@ -111,11 +111,10 @@
     "overrides": {
       "@babel/helpers@<7.26.10": ">=7.26.10",
       "tar-fs@>=2.0.0 <2.1.3": ">=2.1.3",
-      "axios@>=1.0.0 <1.20.0": ">=1.20.0 <2",
+      "axios@>=1.0.0 <1.22.0": ">=1.22.0 <2",
       "form-data@>=4.0.0 <4.0.6": ">=4.0.6 <5",
-      "ws@>=8.0.0 <8.21.0": ">=8.21.0 <9",
       "tmp@<0.2.6": ">=0.2.6",
-      "protobufjs@<7.6.5": ">=7.6.5 <8",
+      "protobufjs@<7.6.6": ">=7.6.6 <8",
       "@protobufjs/utf8@<1.1.1": ">=1.1.1",
       "@grpc/grpc-js@>=1.14.0 <1.14.5": ">=1.14.5 <2",
       "undici@>=7.0.0 <7.30.1": ">=7.30.1 <8",
@@ -131,7 +130,11 @@
       "js-yaml@>=4.0.0 <4.3.2": ">=4.3.2 <5",
       "@babel/core@<=7.29.0": ">=7.29.6 <8",
       "@xhmikosr/decompress@<10.2.2": ">=10.2.2 <11",
-      "browserslist@<4.28.7": ">=4.28.7 <5"
+      "browserslist@<4.28.7": ">=4.28.7 <5",
+      "cross-spawn@>=7.0.0 <7.1.1": ">=7.1.1 <8",
+      "@humanfs/node@<0.16.8": ">=0.16.8 <0.17",
+      "semver@>=6.0.0 <6.3.2": ">=6.3.2 <7",
+      "semver@>=7.0.0 <7.8.6": ">=7.8.6 <8"
     }
   }
 }
