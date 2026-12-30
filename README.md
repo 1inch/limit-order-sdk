@@ -37,7 +37,7 @@ const order = await sdk.createOrder({
     makerAsset: new Address('0xdac17f958d2ee523a2206206994597c13d831ec7'),
     takerAsset: new Address('0x111111111117dc0aa78b770fa6a738034120c302'),
     makingAmount: 100_000000n, // 100 USDT
-    takingAmount: 10_00000000000000000n, // 10 1INCH
+    takingAmount: 10_000000000000000000n, // 10 1INCH
     maker: new Address(maker.address),
     // salt? : bigint
     // receiver? : Address
@@ -149,7 +149,7 @@ const order = new RfqOrder({
     makerAsset: new Address('0xdac17f958d2ee523a2206206994597c13d831ec7'),
     takerAsset: new Address('0x111111111117dc0aa78b770fa6a738034120c302'),
     makingAmount: 100_000000n, // 100 USDT
-    takingAmount: 10_00000000000000000n, // 10 1INCH
+    takingAmount: 10_000000000000000000n, // 10 1INCH
     maker: new Address(maker.address)
 }, {
     allowedSender: new Address('0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045'),
